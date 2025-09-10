@@ -1,0 +1,3 @@
+protocol ___VARIABLE_moduleName___InteractorProtocol: Sendable {}
+
+final class ___VARIABLE_moduleName___Interactor: ___VARIABLE_moduleName___InteractorProtocol {}
